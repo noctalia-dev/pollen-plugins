@@ -1,6 +1,6 @@
 id = "pollen/translator"
 name = "Translator"
-version = "1.0.0"
+version = "1.0.1"
 plugin_api = 1
 author = "pollen"
 license = "MIT"
@@ -45,4 +45,5 @@ type = "string"
 label_key = "settings.deepl_api_key.label"
 description_key = "settings.deepl_api_key.description"
 default = ""
+secret = true
 visible_when = { key = "provider", values = ["deepl"] }
