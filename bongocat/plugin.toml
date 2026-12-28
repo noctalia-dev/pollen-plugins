@@ -39,13 +39,13 @@ capabilities = { text = false, icon = false }
   key = "audio_spectrum"
   type = "bool"
   label_key = "settings.audio_spectrum.label"
-  default = false
+  default = true
 
   [[widget.setting]]
   key = "tappy_mode"
   type = "bool"
   label_key = "settings.tappy_mode.label"
-  default = false
+  default = true
   visible_when = { key = "audio_spectrum", values = ["true"] }
 
   [[widget.setting]]

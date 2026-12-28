@@ -21,9 +21,10 @@ paths from `/dev/input/by-id/` or `/dev/input/by-path/` when possible because
 devices, including Bluetooth keyboards, may not expose a stable path; using
 their `/dev/input/eventN` path is supported.
 
-Audio reactivity is controlled separately with `audio_spectrum`. When enabled,
-the widget can tap to the beat, flash rave colors on beat, and optionally ignore
-audio unless MPRIS reports media playback.
+The cat taps to the beat of playing audio by default. Turn off `tappy_mode` to
+stop the tapping, or `audio_spectrum` to stop listening to audio altogether. The
+widget can also flash rave colors on beat and ignore audio unless MPRIS reports
+media playback.
 
 ## Requirements
 
@@ -39,8 +40,8 @@ Audio reactivity uses Pollen's PipeWire spectrum callback.
 | --- | --- | --- | --- |
 | `input_devices` | `string_list` | `[]` | Input device paths or globs to read with `evtest`. |
 | `executable_path` | `file` | `evtest` | Path to the input reader executable. |
-| `audio_spectrum` | `bool` | `false` | Enables PipeWire audio spectrum events. |
-| `tappy_mode` | `bool` | `false` | Makes the cat tap its paws to detected beats. |
+| `audio_spectrum` | `bool` | `true` | Enables PipeWire audio spectrum events. |
+| `tappy_mode` | `bool` | `true` | Makes the cat tap its paws to detected beats. |
 | `rave_mode` | `bool` | `false` | Flashes cat colors on detected beats. |
 | `use_mpris_filter` | `bool` | `false` | Reacts only while an MPRIS player is playing. |
 
