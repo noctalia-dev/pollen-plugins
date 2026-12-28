@@ -8,3 +8,67 @@
 # plugin_api, so an older release stays installable instead of the plugin vanishing.
 # On every row, updated_at dates the commit that first shipped that row's version.
 
+[[plugin]]
+id = "pollen/bongocat"
+name = "Bongo Cat"
+version = "1.0.0"
+updated_at = 1798422220
+added_at = 1798422220
+author = "pollen"
+license = "MIT"
+icon = "cat"
+description = "A cat that slaps your bar when you type or to the beat."
+plugin_api = 1
+tags = ["fun", "animation"]
+
+[[plugin]]
+id = "pollen/kaomoji"
+name = "Kaomoji"
+version = "1.0.0"
+updated_at = 1798422220
+added_at = 1798422220
+author = "pollen"
+license = "MIT"
+icon = "mood-smile"
+description = "Browse and search kaomoji emoticons from the launcher and copy them to the clipboard."
+plugin_api = 1
+tags = ["emoticon", "launcher"]
+
+[[plugin]]
+id = "pollen/notes"
+name = "Notes"
+version = "1.0.0"
+updated_at = 1798422220
+added_at = 1798422220
+author = "pollen"
+license = "MIT"
+icon = "notes"
+description = "Quick text notes in a full-height side panel."
+plugin_api = 1
+tags = ["productivity"]
+
+[[plugin]]
+id = "pollen/translator"
+name = "Translator"
+version = "1.0.0"
+updated_at = 1798422220
+added_at = 1798422220
+author = "pollen"
+license = "MIT"
+icon = "language"
+description = "Translate text from the launcher via Google Translate or DeepL."
+plugin_api = 1
+tags = ["language", "launcher"]
+
+[[plugin]]
+id = "pollen/world_clock"
+name = "World Clock"
+version = "1.0.0"
+updated_at = 1798422220
+added_at = 1798422220
+author = "pollen"
+license = "MIT"
+icon = "world"
+description = "A world clock panel and bar widget for tracking multiple timezones."
+plugin_api = 1
+tags = ["clock", "time", "utility"]
