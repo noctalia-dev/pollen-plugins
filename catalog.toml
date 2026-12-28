@@ -50,8 +50,8 @@ tags = ["productivity"]
 [[plugin]]
 id = "pollen/translator"
 name = "Translator"
-version = "1.0.0"
-updated_at = 1798422220
+version = "1.0.1"
+updated_at = 1798427101
 added_at = 1798422220
 author = "pollen"
 license = "MIT"
